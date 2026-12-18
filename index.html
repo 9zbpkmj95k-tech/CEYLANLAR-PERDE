@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CEYLANLAR PERDE</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #101010;
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .background {
+            position: absolute;
+            inset: 20px;
+            border: 1px solid rgba(194, 164, 105, 0.35);
+            pointer-events: none;
+        }
+
+        .content {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            padding: 30px;
+            animation: appear 1.5s ease;
+        }
+
+        .symbol {
+            color: #c5a66c;
+            font-size: 25px;
+            margin-bottom: 35px;
+            letter-spacing: 12px;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(35px, 8vw, 82px);
+            font-weight: 500;
+            letter-spacing: 8px;
+            color: #d5bd91;
+            line-height: 1.3;
+        }
+
+        .line {
+            width: 100px;
+            height: 1px;
+            background: #c5a66c;
+            margin: 35px auto;
+        }
+
+        .ceo {
+            font-size: 13px;
+            letter-spacing: 5px;
+            font-weight: 400;
+            color: #ffffff;
+            text-transform: uppercase;
+        }
+
+        .position {
+            margin-top: 12px;
+            font-size: 10px;
+            letter-spacing: 4px;
+            color: #b69a68;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 55px;
+            width: 100%;
+            text-align: center;
+            font-size: 9px;
+            letter-spacing: 4px;
+            color: #777;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                letter-spacing: 3px;
+            }
+
+            .ceo {
+                letter-spacing: 3px;
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background"></div>
+
+    <main class="content">
+        <div class="symbol">✦</div>
+        <h1>CEYLANLAR<br>PERDE</h1>
+        <div class="line"></div>
+        <p class="ceo">CEO MUHAMMED CEYLAN</p>
+        <p class="position">EST. EXCELLENCE</p>
+    </main>
+
+    <div class="footer">CEYLANLAR PERDE</div>
+</body>
+</html>
